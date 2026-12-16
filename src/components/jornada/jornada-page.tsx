@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from "react";
 import { Check, Pause, Play } from "lucide-react";
+import webholosLogo from "@/assets/webholos-logo.png.asset.json";
 import { ModuleCarousel } from "./module-carousel";
 import {
   ASSET_BASE,
@@ -402,7 +403,16 @@ export function JornadaPage() {
       </section>
 
       <footer className="site-footer">
-        <img src={`${ASSET_BASE}/2025/10/wh-logobranco.png`} alt="WebHoje Cursos Online" width="420" height="115" loading="lazy" />
+        <div className="footer-brand">
+          <img
+            src={webholosLogo.url}
+            alt="WebHolos"
+            width="1418"
+            height="1109"
+            loading="lazy"
+          />
+          <span className="footer-brand-tagline">Cursos Online</span>
+        </div>
         <nav aria-label="Links do rodapé">
           <a href="https://marketwebhoje.com/cursos/" target="_blank" rel="noreferrer"><strong>VER TODOS OS PRODUTOS</strong></a>
           <a href="https://www.webhoje.com/" target="_blank" rel="noreferrer">Sobre nós</a>
