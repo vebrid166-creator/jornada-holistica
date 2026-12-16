@@ -1,23 +1,29 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { JornadaPage } from "../components/jornada/jornada-page";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+const title =
+  "Formação Jornada Holística – Desperte seu potencial holístico";
+const description =
+  "O curso Formação Jornada Holística é um guia completo e prático para você despertar seu potencial holístico.";
+const cover =
+  "https://formacaojornadaholistica.com/wp-content/uploads/2024/09/thumb-holistico.webp";
+
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title },
+      { name: "description", content: description },
+      { property: "og:title", content: title },
+      { property: "og:description", content: description },
+      { property: "og:type", content: "website" },
+      { property: "og:image", content: cover },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: cover },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
+  return <JornadaPage />;
 }

@@ -45,3 +45,8 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+## Jornada Holística
+
+- Keep the landing-page components in `src/components/jornada/`, with offer copy and external destinations in `data.ts`, so content stays separate from carousel behavior.
+- Open YouTube videos on YouTube instead of embedding players: the project's iframe sandbox rule is incompatible with the player's runtime requirements.

@@ -1,0 +1,103 @@
+{
+  "source": "https://github.com/suporteprimeshotx-cell/jornada-hol-stica",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "TanStack Start landing page, Jornada components, styles and tests",
+      "outcome": "migrate",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "schema",
+      "source": "inspection manifest and source tree",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "records",
+      "source": "inspection manifest and source tree",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "auth_identities",
+      "source": "inspection manifest and source tree",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "authorization",
+      "source": "inspection manifest and source tree",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "uploaded_file_bytes",
+      "source": "public folder and application references",
+      "outcome": "preserve_external_assets",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "external_providers",
+      "source": "Hotmart checkout, WhatsApp, YouTube and WebHoje links",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "public_endpoints",
+      "source": "inspection manifest and source tree",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "callbacks",
+      "source": "inspection manifest and source tree",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "webhooks",
+      "source": "inspection manifest and source tree",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "schedules",
+      "source": "inspection manifest and source tree",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "secrets",
+      "source": "inspection manifest and source tree",
+      "outcome": "not_present",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "cutover",
+      "source": "single landing page at /",
+      "outcome": "recreate",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "verification",
+      "source": "source tests and running application",
+      "outcome": "verify",
+      "status": "verified",
+      "next_action": "None"
+    }
+  ]
+}
