@@ -48,6 +48,6 @@ export const audience = [
 
 export const WHATSAPP_URL =
   "https://wa.me/14065002287?text=Quero%20saber%20mais%20sobre%20o%20Curso%20de%20Forma%C3%A7%C3%A3o%20Jornada%20Hol%C3%ADstica";
-export const CHECKOUT_URL = "https://pay.cakto.com.br/3ber44i_1481300";
+export const CHECKOUT_URL = "https://pay.cakto.com.br/wsdsjej_1481336";
 export const MAIN_VIDEO_URL = "https://youtu.be/R6XdF6KyZD4";
 export const TESTIMONIAL_VIDEO_URL = "https://youtube.com/shorts/cLHcobIgu2g";

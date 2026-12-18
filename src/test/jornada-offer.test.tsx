@@ -25,7 +25,16 @@ describe("Jornada Holística offer", () => {
     expect(
       screen.getByRole("link", { name: /sim, quero me inscrever agora/i }),
     ).toHaveAttribute("href", CHECKOUT_URL);
-    expect(CHECKOUT_URL).toBe("https://pay.cakto.com.br/3ber44i_1481300");
+    expect(CHECKOUT_URL).toBe("https://pay.cakto.com.br/wsdsjej_1481336");
+  });
+
+  it("leaves the footer menu items without links", () => {
+    renderPage();
+
+    const footer = screen.getByRole("contentinfo");
+    expect(footer.querySelectorAll("a")).toHaveLength(0);
+    expect(footer.textContent).toContain("VER TODOS OS PRODUTOS");
+    expect(footer.textContent).toContain("Política de Privacidade");
   });
 
   it("states a secure purchase with 7 days to return", () => {

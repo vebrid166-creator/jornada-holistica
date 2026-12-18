@@ -421,13 +421,13 @@ export function JornadaPage() {
           />
           <span className="footer-brand-tagline">Cursos Online</span>
         </div>
-        <nav aria-label="Links do rodapé">
-          <a href="https://marketwebhoje.com/cursos/" target="_blank" rel="noreferrer"><strong>VER TODOS OS PRODUTOS</strong></a>
-          <a href="https://www.webhoje.com/" target="_blank" rel="noreferrer">Sobre nós</a>
-          <a href="https://www.webhoje.com/suporte/" target="_blank" rel="noreferrer">Suporte</a>
-          <a href="https://formacaojornadaholistica.com/termos-de-uso/" target="_blank" rel="noreferrer">Termos de Uso</a>
-          <a href="https://formacaojornadaholistica.com/politica-de-privacidade/" target="_blank" rel="noreferrer">Política de Privacidade</a>
-        </nav>
+        <div className="footer-links">
+          <span><strong>VER TODOS OS PRODUTOS</strong></span>
+          <span>Sobre nós</span>
+          <span>Suporte</span>
+          <span>Termos de Uso</span>
+          <span>Política de Privacidade</span>
+        </div>
         <p>© WebHolos | Todos os direitos reservados. CNPJ: 20.293.416/0001-52</p>
       </footer>
 
