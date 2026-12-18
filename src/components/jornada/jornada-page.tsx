@@ -1,6 +1,7 @@
 import { useState, type ReactNode } from "react";
 import { Check, Pause, Play } from "lucide-react";
 import webholosLogo from "@/assets/webholos-logo.png.asset.json";
+import heroThumb from "@/assets/thumb-holistica-webholos.png.asset.json";
 import { ModuleCarousel } from "./module-carousel";
 import {
   ASSET_BASE,
@@ -119,10 +120,10 @@ export function JornadaPage() {
                 aria-label="Assistir vídeo de apresentação no YouTube"
               >
                 <img
-                  src={`${ASSET_BASE}/2024/09/thumb-holistico.webp`}
+                  src={heroThumb.url}
                   alt="Aperte o play e assista ao vídeo"
-                  width="1280"
-                  height="720"
+                  width="1672"
+                  height="941"
                   fetchPriority="high"
                 />
               </a>
