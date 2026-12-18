@@ -6,6 +6,8 @@ import { ModuleCarousel } from "./module-carousel";
 import {
   ASSET_BASE,
   CHECKOUT_URL,
+  MAIN_VIDEO_URL,
+  TESTIMONIAL_VIDEO_URL,
   WHATSAPP_URL,
   accessItems,
   audience,
@@ -111,21 +113,26 @@ export function JornadaPage() {
                 <strong>mais completa e integrada.</strong>
               </p>
             </div>
-            <div className="hero-video">
-              <a
-                className="hero-video-button"
-                href="https://www.youtube.com/watch?v=gc0hjmEas1E"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="Assistir vídeo de apresentação no YouTube"
-              >
-                <img
-                  src={heroThumb.url}
-                  alt="Aperte o play e assista ao vídeo"
-                  width="1672"
-                  height="941"
-                  fetchPriority="high"
-                />
+            <div className="hero-media">
+              <div className="hero-video">
+                <a
+                  className="hero-video-button"
+                  href={MAIN_VIDEO_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Assistir vídeo de apresentação no YouTube"
+                >
+                  <img
+                    src={heroThumb.url}
+                    alt="Aperte o play e assista ao vídeo"
+                    width="1672"
+                    height="941"
+                    fetchPriority="high"
+                  />
+                </a>
+              </div>
+              <a className="hero-cta" href="#planos">
+                QUERO COMEÇAR AGORA
               </a>
             </div>
           </div>
@@ -271,13 +278,13 @@ export function JornadaPage() {
           <div className="testimonials-grid">
             <a
               className="testimonial-video testimonial-video-link"
-              href="https://www.youtube.com/watch?v=7z4u9Nx2gzg"
+              href={TESTIMONIAL_VIDEO_URL}
               target="_blank"
               rel="noreferrer"
               aria-label="Assistir depoimento do Curso Formação Jornada Holística no YouTube"
             >
               <img
-                src="https://i.ytimg.com/vi/7z4u9Nx2gzg/hq720.jpg"
+                src="https://i.ytimg.com/vi/cLHcobIgu2g/hq720.jpg"
                 alt=""
                 width="349"
                 height="675"
@@ -395,11 +402,11 @@ export function JornadaPage() {
           </ul>
           <div className="price-today">HOJE</div>
           <p className="price-label">POR APENAS:</p>
-          <div className="price-value">R$ 49,90/mês</div>
+          <div className="price-value">R$ 45,90/mês</div>
           <a className="checkout-button" href={CHECKOUT_URL} target="_blank" rel="noreferrer">
             SIM, QUERO ME INSCREVER AGORA!
           </a>
-          <p className="secure-purchase">Compra 100% segura via Hotmart</p>
+          <p className="secure-purchase">Compra 100% segura e 7 dias de devolução</p>
         </article>
       </section>
 
@@ -421,7 +428,7 @@ export function JornadaPage() {
           <a href="https://formacaojornadaholistica.com/termos-de-uso/" target="_blank" rel="noreferrer">Termos de Uso</a>
           <a href="https://formacaojornadaholistica.com/politica-de-privacidade/" target="_blank" rel="noreferrer">Política de Privacidade</a>
         </nav>
-        <p>© WebHoje Cursos Online | Todos os direitos reservados. CNPJ: 20.293.416/0001-52</p>
+        <p>© WebHolos | Todos os direitos reservados. CNPJ: 20.293.416/0001-52</p>
       </footer>
 
       <WhatsAppButton />
