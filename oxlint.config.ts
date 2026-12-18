@@ -205,6 +205,8 @@ export default {
   },
   overrides: [
     { files: ["src/components/ui/**"], rules: off(OFF_FOR_SHADCN_UI) },
+    // User-approved exception: only validated cross-origin YouTube embeds may use both flags.
+    { files: ["src/components/jornada/youtube-video.tsx"], rules: { "react/iframe-missing-sandbox": "off" } },
     ...Object.entries(OFF_FOR_FILES).map(([file, rules]) => ({
       files: [file],
       rules: off(rules),

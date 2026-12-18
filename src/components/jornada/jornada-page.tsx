@@ -3,6 +3,7 @@ import { Check, Pause, Play } from "lucide-react";
 import webholosLogo from "@/assets/webholos-logo.png.asset.json";
 import heroThumb from "@/assets/thumb-holistica-webholos.png.asset.json";
 import { ModuleCarousel } from "./module-carousel";
+import { YouTubeVideo } from "./youtube-video";
 import {
   ASSET_BASE,
   CHECKOUT_URL,
@@ -114,23 +115,7 @@ export function JornadaPage() {
               </p>
             </div>
             <div className="hero-media">
-              <div className="hero-video">
-                <a
-                  className="hero-video-button"
-                  href={MAIN_VIDEO_URL}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="Assistir vídeo de apresentação no YouTube"
-                >
-                  <img
-                    src={heroThumb.url}
-                    alt="Aperte o play e assista ao vídeo"
-                    width="1672"
-                    height="941"
-                    fetchPriority="high"
-                  />
-                </a>
-              </div>
+              <YouTubeVideo link={MAIN_VIDEO_URL} poster={heroThumb.url} title="Assistir vídeo de apresentação" />
               <a className="hero-cta" href="#planos">
                 QUERO COMEÇAR AGORA
               </a>
@@ -276,22 +261,8 @@ export function JornadaPage() {
         <div className="testimonials-container">
           <h2 id="testimonials-title">Veja o Que Nossos Alunos Alcançaram</h2>
           <div className="testimonials-grid">
-            <a
-              className="testimonial-video testimonial-video-link"
-              href={TESTIMONIAL_VIDEO_URL}
-              target="_blank"
-              rel="noreferrer"
-              aria-label="Assistir depoimento do Curso Formação Jornada Holística no YouTube"
-            >
-              <img
-                src="https://i.ytimg.com/vi/cLHcobIgu2g/hq720.jpg"
-                alt=""
-                width="349"
-                height="675"
-                loading="lazy"
-              />
-              <Play aria-hidden="true" />
-            </a>
+            <YouTubeVideo link={TESTIMONIAL_VIDEO_URL} poster="https://i.ytimg.com/vi/cLHcobIgu2g/hq720.jpg"
+              title="Assistir depoimento do Curso Formação Jornada Holística" portrait />
             <div className="testimonial-column">
               <img src={`${ASSET_BASE}/2024/09/dep-holistico-05-1.webp`} alt="Depoimentos de Ana Paula Costa e Ricardo Almeida" loading="lazy" />
               <img src={`${ASSET_BASE}/2024/09/dep-holistico-01-1.webp`} alt="Depoimento de Ricardo Almeida sobre a formação" loading="lazy" />

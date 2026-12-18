@@ -1,11 +1,9 @@
-import { render, screen } from "@testing-library/react";
+import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 
 import { JornadaPage } from "@/components/jornada/jornada-page";
 import {
   CHECKOUT_URL,
-  MAIN_VIDEO_URL,
-  TESTIMONIAL_VIDEO_URL,
 } from "@/components/jornada/data";
 
 function renderPage() {
@@ -53,15 +51,19 @@ describe("Jornada Holística offer", () => {
     ).toHaveAttribute("href", "#planos");
   });
 
-  it("opens the main video and the testimonial on YouTube", () => {
+  it("plays the main video inside the page only after clicking", () => {
     renderPage();
+    expect(document.querySelectorAll("iframe")).toHaveLength(0);
+    fireEvent.click(screen.getByRole("button", { name: "Assistir vídeo de apresentação" }));
+    expect(screen.getByTitle("Assistir vídeo de apresentação")).toHaveAttribute("src", "https://www.youtube.com/embed/R6XdF6KyZD4?autoplay=1&controls=1&playsinline=1&rel=0&hl=pt");
+  });
 
-    expect(
-      screen.getByRole("link", { name: /assistir vídeo de apresentação no youtube/i }),
-    ).toHaveAttribute("href", MAIN_VIDEO_URL);
-    expect(
-      screen.getByRole("link", { name: /assistir depoimento/i }),
-    ).toHaveAttribute("href", TESTIMONIAL_VIDEO_URL);
+  it("plays the testimonial in place with controls and fullscreen", () => {
+    renderPage();
+    fireEvent.click(screen.getByRole("button", { name: "Assistir depoimento do Curso Formação Jornada Holística" }));
+    const player = screen.getByTitle("Assistir depoimento do Curso Formação Jornada Holística");
+    expect(player).toHaveAttribute("src", "https://www.youtube.com/embed/cLHcobIgu2g?autoplay=1&controls=1&playsinline=1&rel=0&hl=pt");
+    expect(player).toHaveAttribute("allowfullscreen");
   });
 
   it("credits WebHolos in the footer", () => {

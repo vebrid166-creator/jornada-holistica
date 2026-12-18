@@ -249,10 +249,11 @@
 .testimonials-container { width: 1140px; max-width: 100%; margin-inline: auto; }
 .testimonials-container > h2 { margin-bottom: 42px; text-align: center; }
 .testimonials-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; align-items: start; }
-.testimonial-video { width: 100%; aspect-ratio: 349 / 675; border: 0; background: var(--dark-card); }
+.testimonial-video { width: 100%; aspect-ratio: 9 / 16; border: 0; background: var(--dark-card); }
 .testimonial-video-link { position: relative; display: block; overflow: hidden; }
 .testimonial-video-link img { width: 100%; height: 100%; object-fit: cover; }
-.testimonial-video-link > svg { position: absolute; top: 50%; left: 50%; width: 64px; height: 64px; padding: 18px; border-radius: 50%; color: var(--white); background: var(--brand-light); transform: translate(-50%, -50%); }
+.testimonial-video-link button > svg { position: absolute; top: 50%; left: 50%; width: 64px; height: 64px; padding: 18px; border-radius: 50%; color: var(--white); background: var(--brand-light); transform: translate(-50%, -50%); }
+.testimonial-video iframe { display: block; width: 100%; height: 100%; border: 0; }
 .testimonial-video-link:focus-visible { outline: 4px solid var(--brand-light); outline-offset: 4px; }
 .testimonial-column { display: grid; gap: 18px; }
 .testimonial-column img { width: 100%; height: auto; }

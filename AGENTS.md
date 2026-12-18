@@ -33,7 +33,8 @@ use the editor.
 
 The `lint` script runs Oxlint with the rules in `oxlint.config.ts`.
 Run it after changing code and fix each finding in the code: do not disable a
-rule, add an ignore or add a cast. Fix type errors first.
+rule, add an ignore or add a cast, except the user-approved YouTube iframe rule
+override limited to `src/components/jornada/youtube-video.tsx`. Fix type errors first.
 
 Common findings:
 
@@ -49,4 +50,4 @@ Common findings:
 ## Jornada Holística
 
 - Keep the landing-page components in `src/components/jornada/`, with offer copy and external destinations in `data.ts`, so content stays separate from carousel behavior.
-- Open YouTube videos on YouTube instead of embedding players: the project's iframe sandbox rule is incompatible with the player's runtime requirements.
+- Play main and testimonial videos inline in `youtube-video.tsx`; its user-approved sandbox-rule exception permits scripts and same-origin only on validated cross-origin YouTube embeds, because the player needs both. Never embed same-origin or arbitrary URLs there.
