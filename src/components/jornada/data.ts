@@ -18,7 +18,7 @@ export const outcomes = [
 
 export const accessItems = [
   "Certificado digital reconhecido, válido para atuação profissional",
-  "Acesso imediato e contínuo a todo conteúdo da plataforma",
+  "Acesso ao conteúdo da plataforma durante o período contratado",
   "Suporte disponível para tirar todas as suas dúvidas ao longo do aprendizado",
   "Comunidade exclusiva de alunos para compartilhar sua evolução e se inspirar",
 ];
@@ -47,28 +47,35 @@ export const audience = [
 ];
 
 export const CHECKOUT_URL = "https://pay.cakto.com.br/wsdsjej_1481336";
+export const OFFER_PRICE = "R$ 35,90";
 export const MAIN_VIDEO_URL = "https://youtu.be/R6XdF6KyZD4";
 export const TESTIMONIAL_VIDEO_URL = "https://youtube.com/shorts/cLHcobIgu2g";
 
 export const TRIAL_EMAIL = "helporviasac@gmail.com";
-export const TRIAL_SUBJECT = "Solicitação de acesso gratuito — Jornada Holística";
+export const TRIAL_SUBJECT = "Solicitação de teste gratuito — Jornada Holística";
 export const TRIAL_BODY = `Olá, equipe Jornada Holística!
 
-Gostaria de solicitar meu acesso gratuito de 24 horas para conhecer a plataforma e os conteúdos da formação.
+Gostaria de solicitar meu acesso gratuito de 24 horas para conhecer a plataforma e garantir a condição promocional de ${OFFER_PRICE} em pagamento único.
 
 Nome:
 
-Aguardo as orientações de acesso. Obrigado!`;
+Aguardo as orientações de acesso.
+
+Obrigado!`;
 export const TRIAL_MAILTO = `mailto:${TRIAL_EMAIL}?subject=${encodeURIComponent(TRIAL_SUBJECT)}&body=${encodeURIComponent(TRIAL_BODY)}`;
 
 export const trialQuestions = [
   {
-    question: "Posso conhecer a plataforma antes de comprar?",
-    answer: `Sim! Você pode solicitar 24 horas de acesso gratuito enviando um e-mail para ${TRIAL_EMAIL}.`,
+    question: "Preciso pagar mensalidade?",
+    answer: `Não. O valor promocional de ${OFFER_PRICE} é um pagamento único, sem mensalidades ou cobranças recorrentes.`,
   },
   {
-    question: "O acesso experimental gera alguma cobrança?",
-    answer: "Não. O período experimental é gratuito e não gera cobrança automática nem obrigação de compra.",
+    question: "Posso experimentar antes de comprar?",
+    answer: `Sim! Solicite seu acesso gratuito de 24 horas pelo e-mail ${TRIAL_EMAIL}.`,
+  },
+  {
+    question: "O teste gratuito gera alguma cobrança automática?",
+    answer: "Não. Você poderá decidir se deseja comprar após conhecer a plataforma. O teste é gratuito e não gera cobrança automática nem obrigação de compra.",
   },
   {
     question: "Como recebo meu acesso gratuito?",

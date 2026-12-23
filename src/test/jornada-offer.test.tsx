@@ -11,17 +11,18 @@ function renderPage() {
 }
 
 describe("Jornada Holística offer", () => {
-  it("shows the monthly price of R$ 45,90", () => {
+  it("shows R$ 35,90 as a one-time payment without monthly fees", () => {
     renderPage();
 
-    expect(screen.getByText("R$ 45,90/mês")).toBeInTheDocument();
+    expect(screen.getByText("R$ 35,90")).toBeInTheDocument();
+    expect(screen.getByText("Pagamento único. Sem mensalidades.")).toBeInTheDocument();
   });
 
   it("sends the checkout button to the Cakto payment page", () => {
     renderPage();
 
     expect(
-      screen.getByRole("link", { name: /sim, quero me inscrever agora/i }),
+      screen.getByRole("link", { name: /quero garantir minha oferta/i }),
     ).toHaveAttribute("href", CHECKOUT_URL);
     expect(CHECKOUT_URL).toBe("https://pay.cakto.com.br/wsdsjej_1481336");
   });

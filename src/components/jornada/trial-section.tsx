@@ -10,12 +10,12 @@ export function TrialSection() {
           <p className="section-eyebrow">EXPERIMENTE ANTES DE DECIDIR</p>
           <h2 id="trial-title">Conheça a Jornada Holística gratuitamente por 24 horas</h2>
           <p><strong>Ainda tem dúvidas se a formação é para você?</strong></p>
-          <p>Explore nossa plataforma, conheça o conteúdo e descubra nossa metodologia de ensino antes de tomar sua decisão.</p>
+          <p>Explore nossa plataforma, conheça os conteúdos e descubra nossa metodologia antes de realizar sua compra.</p>
           <ul className="trial-benefits">
             <li><Clock3 aria-hidden="true" /><span>24 horas de acesso gratuito.</span></li>
             <li><Gift aria-hidden="true" /><span>Sem compromisso de compra.</span></li>
-            <li><ShieldCheck aria-hidden="true" /><span>Sem necessidade de cadastrar cartão de crédito.</span></li>
-            <li><ShieldCheck aria-hidden="true" /><span>Conheça a plataforma antes de investir.</span></li>
+            <li><ShieldCheck aria-hidden="true" /><span>Sem cartão de crédito.</span></li>
+            <li><ShieldCheck aria-hidden="true" /><span>Sem cobranças automáticas.</span></li>
           </ul>
         </div>
         <div className="trial-request">

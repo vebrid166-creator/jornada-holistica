@@ -8,6 +8,7 @@ import { TrialFaq, TrialSection } from "./trial-section";
 import {
   ASSET_BASE,
   CHECKOUT_URL,
+  OFFER_PRICE,
   MAIN_VIDEO_URL,
   TESTIMONIAL_VIDEO_URL,
   accessItems,
@@ -271,7 +272,7 @@ export function JornadaPage() {
               Com ele, você fortalece sua autoridade profissional, amplia suas oportunidades e se posiciona com mais credibilidade diante de quem busca equilíbrio e transformação.
             </p>
             <p>
-              <strong>O certificado digital pode ser solicitado após a conclusão da formação, enquanto sua assinatura estiver ativa</strong>,
+              <strong>O certificado digital pode ser solicitado após a conclusão da formação, durante o período de acesso contratado</strong>,
               garantindo o reconhecimento oficial da sua trajetória ao longo da Jornada.
             </p>
             <p>Este é o marco da sua evolução — unindo conhecimento e prática para uma atuação mais segura e valorizada.</p>
@@ -315,10 +316,10 @@ export function JornadaPage() {
             loading="lazy"
           />
           <div>
-            <h2 id="updates-title">Acesso Completo e Atualizações Ilimitadas: Esteja Sempre um Passo à Frente!</h2>
+            <h2 id="updates-title">Acesso à Formação e Atualizações: Aprenda no Seu Ritmo!</h2>
             <p>
               Ao se inscrever na <strong>Jornada Holística</strong>, você garante <strong>acesso total</strong> a todos os módulos, videoaulas e materiais exclusivos.
-              Mas isso não é tudo! Enquanto sua assinatura estiver ativa, você poderá <strong>acessar o conteúdo quando e quantas vezes quiser—pausar, rever</strong>{" "}
+              Durante o período de acesso contratado, você poderá <strong>acessar o conteúdo quando e quantas vezes quiser—pausar, rever</strong>{" "}
               e até <strong>revisitar</strong> os temas mais importantes no seu ritmo.
             </p>
             <p>
@@ -327,30 +328,31 @@ export function JornadaPage() {
             </p>
             <p>
               <strong>Aprendizado contínuo e em constante evolução</strong>, para que você nunca pare de crescer e se aperfeiçoar.{" "}
-              <strong>Manter-se atualizado e dominar as técnicas mais modernas está ao seu alcance, a qualquer momento!</strong>
+              <strong>Aproveite os conteúdos e atualizações disponíveis durante seu período de acesso.</strong>
             </p>
           </div>
         </div>
       </section>
 
       <section id="planos" className="pricing-section" aria-labelledby="pricing-title">
-        <h2 id="pricing-title">Oferta Especial Por Tempo Limitado!</h2>
+        <h2 id="pricing-title">OFERTA ESPECIAL JORNADA HOLÍSTICA</h2>
         <article className="pricing-card">
+          <div className="offer-highlight">OFERTA ESPECIAL · PAGAMENTO ÚNICO</div>
           <h3>Formação Holística Completa</h3>
           <p className="pricing-intro">
-            Experimente a formação e veja toda a transformação em sua prática, com a flexibilidade de cancelar a qualquer momento!
+            Tenha acesso à formação e explore diferentes conhecimentos e práticas holísticas em uma única plataforma.
           </p>
           <ul className="pricing-list">
-            <li><Check aria-hidden="true" /><span><strong>Acesso Completo a Formação:</strong> Todos os módulos e aulas disponíveis imediatamente.</span></li>
+            <li><Check aria-hidden="true" /><span><strong>Acesso à Formação:</strong> Módulos e aulas disponíveis durante o período contratado.</span></li>
             <li><Check aria-hidden="true" /><span><strong>Atualizações Constantes:</strong> Receba novos conteúdos e atualizações em tempo real.</span></li>
             <li><Check aria-hidden="true" /><span><strong>Suporte Total e Comunidade VIP:</strong> Acesso ao grupo de suporte.</span></li>
-            <li><Check aria-hidden="true" /><span><strong>Assine:</strong> e Cancele na hora que quiser.</span></li>
+            <li><Check aria-hidden="true" /><span><strong>Sem assinatura:</strong> Sem mensalidades ou cobranças recorrentes.</span></li>
           </ul>
-          <div className="price-today">HOJE</div>
           <p className="price-label">POR APENAS:</p>
-          <div className="price-value">R$ 45,90/mês</div>
+          <div className="price-value">{OFFER_PRICE}</div>
+          <p className="payment-terms">Pagamento único. Sem mensalidades.</p>
           <a className="checkout-button" href={CHECKOUT_URL} target="_blank" rel="noreferrer">
-            SIM, QUERO ME INSCREVER AGORA!
+            QUERO GARANTIR MINHA OFERTA
           </a>
           <a className="trial-secondary-link" href="#acesso-gratuito">
             Ainda está em dúvida? Experimente gratuitamente por 24 horas.
