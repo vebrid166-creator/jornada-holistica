@@ -4,6 +4,7 @@ import webholosLogo from "@/assets/webholos-logo.png.asset.json";
 import heroThumb from "@/assets/thumb-holistica-webholos.png.asset.json";
 import { ModuleCarousel } from "./module-carousel";
 import { YouTubeVideo } from "./youtube-video";
+import { TrialFaq, TrialSection } from "./trial-section";
 import {
   ASSET_BASE,
   CHECKOUT_URL,
@@ -181,6 +182,8 @@ export function JornadaPage() {
         </div>
       </section>
 
+      <TrialSection />
+
       <section className="accreditation-section" aria-labelledby="accreditation-title">
         <div className="accreditation-layout">
           <img
@@ -349,9 +352,14 @@ export function JornadaPage() {
           <a className="checkout-button" href={CHECKOUT_URL} target="_blank" rel="noreferrer">
             SIM, QUERO ME INSCREVER AGORA!
           </a>
+          <a className="trial-secondary-link" href="#acesso-gratuito">
+            Ainda está em dúvida? Experimente gratuitamente por 24 horas.
+          </a>
           <p className="secure-purchase">Compra 100% segura e 7 dias de devolução</p>
         </article>
       </section>
+
+      <TrialFaq />
 
       <footer className="site-footer">
         <div className="footer-brand">

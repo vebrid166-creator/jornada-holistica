@@ -49,3 +49,29 @@ export const audience = [
 export const CHECKOUT_URL = "https://pay.cakto.com.br/wsdsjej_1481336";
 export const MAIN_VIDEO_URL = "https://youtu.be/R6XdF6KyZD4";
 export const TESTIMONIAL_VIDEO_URL = "https://youtube.com/shorts/cLHcobIgu2g";
+
+export const TRIAL_EMAIL = "helporviasac@gmail.com";
+export const TRIAL_SUBJECT = "Solicitação de acesso gratuito — Jornada Holística";
+export const TRIAL_BODY = `Olá, equipe Jornada Holística!
+
+Gostaria de solicitar meu acesso gratuito de 24 horas para conhecer a plataforma e os conteúdos da formação.
+
+Nome:
+
+Aguardo as orientações de acesso. Obrigado!`;
+export const TRIAL_MAILTO = `mailto:${TRIAL_EMAIL}?subject=${encodeURIComponent(TRIAL_SUBJECT)}&body=${encodeURIComponent(TRIAL_BODY)}`;
+
+export const trialQuestions = [
+  {
+    question: "Posso conhecer a plataforma antes de comprar?",
+    answer: `Sim! Você pode solicitar 24 horas de acesso gratuito enviando um e-mail para ${TRIAL_EMAIL}.`,
+  },
+  {
+    question: "O acesso experimental gera alguma cobrança?",
+    answer: "Não. O período experimental é gratuito e não gera cobrança automática nem obrigação de compra.",
+  },
+  {
+    question: "Como recebo meu acesso gratuito?",
+    answer: "Após enviar sua solicitação por e-mail, aguarde as orientações da nossa equipe de atendimento.",
+  },
+];
