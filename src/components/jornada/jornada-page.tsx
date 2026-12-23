@@ -348,8 +348,13 @@ export function JornadaPage() {
             <li><Check aria-hidden="true" /><span><strong>Suporte Total e Comunidade VIP:</strong> Acesso ao grupo de suporte.</span></li>
             <li><Check aria-hidden="true" /><span><strong>Sem assinatura:</strong> Sem mensalidades ou cobranças recorrentes.</span></li>
           </ul>
+          <p className="price-reference">De <s>R$ 97,00</s></p>
           <p className="price-label">POR APENAS:</p>
           <div className="price-value">{OFFER_PRICE}</div>
+          <div className="offer-savings">
+            <strong>ECONOMIZE R$ 61,10</strong>
+            <span>Aproximadamente 63% de desconto</span>
+          </div>
           <p className="payment-terms">Pagamento único. Sem mensalidades.</p>
           <a className="checkout-button" href={CHECKOUT_URL} target="_blank" rel="noreferrer">
             QUERO GARANTIR MINHA OFERTA
